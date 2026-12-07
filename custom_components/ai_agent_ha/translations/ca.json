@@ -13,7 +13,7 @@
             },
             "configure": {
                 "title": "Agent d'IA HA - Configurar {provider}",
-                "description": "Configura les teves credencials d'API i el model de {provider}",
+                "description": "Introdueix el valor de «{token_label}» i, si vols, selecciona un model.",
                 "data": {
                     "llama_token": "Token de l'API de Llama",
                     "openai_token": "Clau de l'API d'OpenAI",
@@ -58,7 +58,7 @@
             },
             "configure_options": {
                 "title": "Agent d'IA HA - Configurar {provider}",
-                "description": "Actualitza les teves credencials d'API i el model de {provider}",
+                "description": "Actualitza el valor de «{token_label}» i la configuració del model.",
                 "data": {
                     "llama_token": "Token de l'API de Llama",
                     "openai_token": "Clau de l'API d'OpenAI",
